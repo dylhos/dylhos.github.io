@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dylan: engineering portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f8f9;--ink:#14232e;--mute:#546673;--line:#cdd7de;--copper:#a4521f;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1b24;--ink:#e6eef2;--mute:#9db0bc;--line:#2c3e4a;--copper:#e39a66;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1b24;--ink:#e6eef2;--mute:#9db0bc;--line:#2c3e4a;--copper:#e39a66;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 Archivo,system-ui,sans-serif}
+main{max-width:62rem;margin:auto;padding:3rem 1.25rem}
+h1{font-size:clamp(3rem,12vw,6.5rem);font-stretch:125%;font-weight:800;line-height:1;margin:0}
+h2{font-size:1.9rem;font-stretch:115%;border-bottom:3px solid var(--copper);padding-bottom:.4rem;margin:4rem 0 0}
+h3{margin:0;font-size:1.25rem;line-height:1.3}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;margin-top:1.5rem}
+a{color:var(--copper);font-weight:600}
+article{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:2rem;padding:2rem 0;border-bottom:1px solid var(--line)}
+.photo{aspect-ratio:4/3;border:2px dashed var(--line);display:grid;place-items:center;text-align:center;padding:1rem;color:var(--mute)}
+.date{color:var(--mute);margin:.25rem 0 .5rem}
+ul{padding-left:1.1rem;margin:.5rem 0}
+</style>
+</head>
+<body>
+<main>
+<h1>Dylan</h1>
+<p>Mechatronic Systems Engineering student at Simon Fraser University, graduating 2027. I work on motor control, power electronics, robotic manipulators and control systems.</p>
+<nav><a href="#electrical">Electrical and controls</a><a href="#mechanical">Mechanical</a><a href="#certifications">Certifications</a></nav>
+
+<h2 id="electrical">Electrical and controls projects</h2>
+<article><div class="photo">Photo: PSpice schematic or breadboard</div><div>
+<h3>EEG amplification circuit</h3><p class="date">Nov 2026. Awarded Best Design Project</p>
+<ul><li>Designed an analog active amplifier in PSpice that brings microvolt scalp signals up to millivolts for an ADC.</li><li>Verified outputs, added noise rejection circuitry and balanced cost trade-offs.</li><li>Prototyping on a breadboard; presented the project to the class.</li></ul></div></article>
+<article><div class="photo">Photo: Altium schematic or PCB layout</div><div>
+<h3>Two-stage buck converter for a CIRC rover</h3><p class="date">Jun 2026 to present</p>
+<ul><li>Designing a 48 V to 3.3 V converter in Altium, with a 12 V intermediate rail.</li><li>Estimating rail loads and sourcing converter ICs with current headroom.</li></ul></div></article>
+<article><div class="photo">Photo: motor and 8051 setup</div><div>
+<h3>DC motor control with an 8051 microcontroller</h3><p class="date">Dec 2025</p>
+<ul><li>Wrote embedded C to generate adjustable PWM from DIP-switch inputs.</li><li>Added proportional feedback that adjusts duty cycle from speed error.</li><li>Interfaced a MOSFET motor driver and a BJT-driven 7-segment display.</li></ul></div></article>
+<article><div class="photo">Photo: Simulink model or step response</div><div>
+<h3>PID control of an automatic door</h3><p class="date">Aug 2025</p>
+<ul><li>Modeled nonlinear state-space equations and linearized transfer functions in Simulink.</li><li>Implemented a gain-scheduled PID controller to track a varying reference.</li><li>Tuned it empirically for low steady-state error and rise time.</li></ul></div></article>
+<article><div class="photo">Photo: rectifier circuit or scope trace</div><div>
+<h3>Adjustable AC-DC power supply</h3><p class="date">Apr 2025</p>
+<ul><li>Designed and prototyped, solo, a full-wave rectifier with variable regulators and a 100 kΩ potentiometer.</li><li>Converted AC mains to a smooth, adjustable DC output.</li><li>Troubleshot with oscilloscopes and multimeters.</li></ul></div></article>
+
+<h2 id="mechanical">Mechanical projects</h2>
+<article><div class="photo">Photo: SolidWorks assembly or FEA plot</div><div>
+<h3>Portable crane design</h3><p class="date">Dec 2025</p>
+<ul><li>Managed a five-person design team.</li><li>Modeled the boom cap and boom extension in SolidWorks and mated them into the assembly.</li><li>Ran hand stress analyses, FEA and motion analysis, and selected McMaster-Carr components.</li></ul></div></article>
+
+<h2 id="certifications">Certifications</h2>
+<article><div class="photo">Photo: certificate or machined part</div><div>
+<h3>CNC Programming and Manufacturing</h3><p class="date">Dec 2025</p>
+<ul><li>G-code fundamentals and CAM for milling and turning in Fusion 360.</li><li>Setup and operation of HAAS 3-axis mill and 2-axis lathe, including probing.</li></ul></div></article>
+<article><div class="photo">Photo: certificate</div><div>
+<h3>Siemens Mechatronic Systems Certification (Systems Assistant, Level 1)</h3><p class="date">Aug 2024</p>
+<ul><li>Exam covering electrical, mechanical, pneumatic and hydraulic circuits, and introductory PLCs.</li><li>Ladder logic in TIA Portal and pneumatic troubleshooting.</li></ul></div></article>
+<article><div class="photo">Photo: hammer or phone holder</div><div>
+<h3>Conventional Machine Tools</h3><p class="date">Aug 2024</p>
+<ul><li>Made a miniature hammer on a lathe and mill in the SFU machine shop.</li><li>Built a sheet-metal phone holder using a foot shear.</li></ul></div></article>
+</main>
+</body>
+</html>
