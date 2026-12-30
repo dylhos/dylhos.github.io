@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dylan: engineering portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f8f9;--ink:#14232e;--mute:#546673;--line:#cdd7de;--copper:#a4521f;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1b24;--ink:#e6eef2;--mute:#9db0bc;--line:#2c3e4a;--copper:#e39a66;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1b24;--ink:#e6eef2;--mute:#9db0bc;--line:#2c3e4a;--copper:#e39a66;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 Archivo,system-ui,sans-serif}
+main{max-width:62rem;margin:auto;padding:3rem 1.25rem}
+h1{font-size:clamp(3rem,12vw,6.5rem);font-stretch:125%;font-weight:800;line-height:1;margin:0}
+h2{font-size:1.9rem;font-stretch:115%;border-bottom:3px solid var(--copper);padding-bottom:.4rem;margin:4rem 0 0}
+h3{margin:0;font-size:1.25rem;line-height:1.3}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;margin-top:1.5rem}
+a{color:var(--copper);font-weight:600}
+article{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:2rem;padding:2rem 0;border-bottom:1px solid var(--line)}
+.photo{aspect-ratio:4/3;border:2px dashed var(--line);display:grid;place-items:center;text-align:center;padding:1rem;color:var(--mute)}
+.photo{align-self:start;overflow:hidden}.photo img{width:100%;height:100%;object-fit:contain}iframe{width:100%;aspect-ratio:16/9;border:0}
+.date{color:var(--mute);margin:.25rem 0 .5rem}
+ul{padding-left:1.1rem;margin:.5rem 0}
+</style>
+</head>
+<body>
+<main>
+<h1>Dylan Hossain</h1>
+<p>Mechatronic Systems Engineering student at Simon Fraser University, graduating 2027. I work on motor control, power electronics, robotic manipulators and control systems.</p>
+<nav><a href="#electrical">Electrical and controls</a><a href="#mechanical">Mechanical</a><a href="#certifications">Certifications</a></nav>
+
+<h2 id="electrical">Electrical and controls projects</h2>
+<article><a class="photo" href="eeg.jpg"><img src="eeg.jpg" alt="EEG amplifier schematic and simulation waveforms"></a><div>
+<h3>EEG Circuit Design (Awarded Best Design Project)</h3><p class="date">Nov 2026</p>
+<ul><li>Designed in PSpice an EEG analog active amplification circuit, taking ±50 µV signals from the scalp to ±50 mV for an ADC.</li><li>Verified outputs in PSpice, added DRL noise rejection feedback circuitry, and incorporated high-pass filtering to work around skin DC offsets.</li><li>Prototyping on a breadboard; presented the project in a formal class presentation.</li></ul></div></article>
+<article><a class="photo" href="buck.jpg"><img src="buck.jpg" alt="PSpice simulation of an LM70880 buck stage"></a><div>
+<h3>Two-stage buck converter for a CIRC rover</h3><p class="date">Jun 2026 to present</p>
+<ul><li>Designing a 48 V to 3.3 V converter in Altium, with a 12 V intermediate rail.</li><li>Estimating rail loads and sourcing converter ICs with current headroom.</li></ul><p class="date">Image: PSpice simulation of a separate 12 V to 5 V, 8 A buck stage (LM70880).</p></div></article>
+<article><a class="photo" href="motor.jpg"><img src="motor.jpg" alt="8051 motor control breadboard with fan"></a><div>
+<h3>Embedded Control of DC Motor with 8051 MCU</h3><p class="date">Dec 2025</p>
+<ul><li>Developed embedded C code on an 8051 microcontroller to generate adjustable PWM for DC motor speed control using DIP-switch inputs.</li><li>Implemented proportional feedback control, dynamically adjusting PWM duty cycle based on real-time speed error.</li><li>Interfaced hardware including MOSFET driver circuitry for motor actuation and BJTs for a multi-digit 7-segment display system.</li><li>Demonstrated system functionality and defended design decisions through examination-style technical questioning.</li></ul></div></article>
+<article><a class="photo" href="acdc.jpg"><img src="acdc.jpg" alt="Testing the power supply on a breadboard with an oscilloscope"></a><div>
+<h3>AC-DC Rectification Circuit Design</h3><p class="date">Apr 2025</p>
+<ul><li>Single-handedly designed and prototyped a full-wave rectifying circuit with variable regulators, integrating a 100 kΩ potentiometer for adjustable output.</li><li>Rectified AC mains voltage into an adjustable smooth DC output with confirmed outputs.</li><li>Performed hands-on troubleshooting with oscilloscopes and Digital Multimeters (DMMs).</li></ul><iframe src="https://www.youtube.com/embed/3emuk2brXt0" title="AC-DC power supply demo" allowfullscreen></iframe><p><a href="https://www.youtube.com/watch?v=3emuk2brXt0">Watch the demo on YouTube</a></p></div></article>
+
+<h2 id="mechanical">Mechanical projects</h2>
+<article><a class="photo" href="crane.jpg"><img src="crane.jpg" alt="SolidWorks render of the portable crane"></a><div>
+<h3>Portable crane design</h3><p class="date"><strong>Role: Project Manager.</strong> Dec 2025</p>
+<ul><li><strong>Project Manager</strong> for a five-person design team.</li><li>Modeled the boom cap and boom extension in SolidWorks and mated them into the assembly.</li><li>Ran hand stress analyses, FEA and motion analysis, and selected McMaster-Carr components.</li></ul></div></article>
+
+<h2 id="certifications">Certifications</h2>
+<article><a class="photo" href="cnc.jpg"><img src="cnc.jpg" alt="CNC certificate"></a><div>
+<h3>CNC Programming and Manufacturing</h3><p class="date">Dec 2025</p>
+<ul><li>Fundamentals of NC (G-Code) programming language.</li><li>CAM design for milling and turning operations using Autodesk Fusion 360.</li><li>Hands-on setup and operation of CNC Mill (HAAS 3-axis) and CNC Lathe (HAAS 2-axis), including tool and workpiece probing.</li></ul></div></article>
+<article><a class="photo" href="siemens.jpg"><img src="siemens.jpg" alt="Siemens SMSCP certificate"></a><div>
+<h3>Siemens Mechatronic Systems Certification Program (Systems Assistant, Level 1)</h3><p class="date">May 2024</p>
+<ul><li>Completed final certification exam on electrical, mechanical, pneumatic/hydraulic circuits, and introductory PLCs.</li><li>Performed ladder logic exercises in Siemens PLC TIA Portal.</li><li>Applied theoretical and hands-on methods to troubleshoot pneumatic circuit malfunctions.</li></ul></div></article>
+<article><a class="photo" href="tools.jpg"><img src="tools.jpg" alt="Machine tools certificate"></a><div>
+<h3>Conventional Machine Tools</h3><p class="date">Aug 2024</p>
+<ul><li>Manufactured a miniature hammer using conventional lathe and mill in the SFU machine shop.</li><li>Fabricated a phone holder by sheet metal bending using a foot shear.</li><li>Developed foundational understanding of metal machining theory and processes.</li></ul></div></article>
+</main>
+</body>
+</html>
